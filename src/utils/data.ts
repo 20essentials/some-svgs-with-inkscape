@@ -1,6 +1,6 @@
 import { assetUrl } from './functions';
 
-export const TOTAL_SVGS = 175;
+export const TOTAL_SVGS = 178;
 
 export const TITLE = `${TOTAL_SVGS} SVGs with Inkscape`;
 
